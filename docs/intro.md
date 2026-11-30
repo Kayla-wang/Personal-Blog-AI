@@ -17,7 +17,7 @@ slug: /
 | [基础能力](./01-fundamentals/python-basics/01-syntax-and-types.md) | Python 基础、Node.js 后端 |
 | [LLM 核心](./02-llm-core/llm-fundamentals/01-models-overview.md) | 模型原理、API 调用、Prompt 工程、模型选型 |
 | [RAG](./03-rag/01-document-processing.md) | 文档处理、分块、向量化、检索与重排 |
-| [Agent 框架](./04-agent-frameworks/python-frameworks/01-langchain.md) | LangChain、LangGraph、LangChain.js、LangGraph.js 等 |
+| [Agent 框架](./04-agent-frameworks/python-frameworks/01-langchain.md) | LangChain、LangGraph、LangChain.js、LangGraph.js、Deep Agents 等 |
 | [设计模式](./05-agent-patterns/patterns/01-single-agent.md) | 单/多 Agent、Plan-and-Execute、记忆、工具设计 |
 | [后端与部署](./06-backend-deploy/01-fastapi.md) | FastAPI、Docker、云部署、流式、数据库 |
 | [评估与调优](./07-evaluation/01-tracing.md) | Tracing、指标、测试集、成本优化 |

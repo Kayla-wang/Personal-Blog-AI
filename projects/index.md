@@ -19,6 +19,7 @@ tags: [Agent, 项目实战, 智能体]
 | [Text-to-SQL](./04-text-to-sql.md) | ⭐⭐⭐ | LangChain.js + SQLite | 3 周 |
 | [数据可视化](./05-data-viz.md) | ⭐⭐⭐ | Vercel AI SDK + ECharts | 3 周 |
 | [Chat BI 语义层](./06-chat-bi/01-overview.md) | ⭐⭐⭐⭐ | TypeScript + AI SDK + zod + SQLite | 3 周 |
+| [Deep Agents 实战案例](./07-deepagents-cases.md) | ⭐⭐⭐ | Deep Agents + LangGraph | 2 周 |
 
 Chat BI 是一个拆成 5 篇的系列，复刻 [SuperSonic](https://github.com/tencentmusic/supersonic) 的核心思路：
 
