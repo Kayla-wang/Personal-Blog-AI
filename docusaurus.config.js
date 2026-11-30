@@ -40,6 +40,14 @@ const config = {
         docs: {
           sidebarPath: './sidebars.js',
           routeBasePath: 'notes',
+          // 排除计划/设计文档，不参与构建、不进侧边栏与搜索索引
+          exclude: [
+            '**/_*.{js,jsx,ts,tsx,md,mdx}',
+            '**/_*/**',
+            '**/*.test.{js,jsx,ts,tsx}',
+            '**/__tests__/**',
+            '**/superpowers/**',
+          ],
         },
         blog: false,
         theme: {
